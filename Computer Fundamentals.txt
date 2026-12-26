@@ -1,0 +1,25 @@
+Computer Fundamentals
+
+1. What is a Computer?
+
+A computer is an electronic device that accepts data, processes it and produces information.
+
+2. What is CPU?
+
+CPU stands for Central Processing Unit. It processes instructions and performs calculations.
+
+3. What is RAM?
+
+RAM stands for Random Access Memory. It temporarily stores data while the computer is running.
+
+4. What is a Motherboard?
+
+A motherboard is the main circuit board that connects all computer components.
+
+5. What is HDD?
+
+HDD stands for Hard Disk Drive. It stores data permanently.
+
+6. What is SSD?
+
+SSD stands for Solid State Drive. It stores data and is generally faster than an HDD.

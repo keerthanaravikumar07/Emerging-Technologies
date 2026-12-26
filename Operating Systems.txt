@@ -1,0 +1,24 @@
+Operating Systems
+
+What is an Operating System?
+
+An operating system (OS) is software that manages a computer and allows users to run applications.
+
+Examples of Operating Systems
+
+1. Windows
+2. Linux
+3. macOS
+4. Android
+
+Functions of an Operating System
+
+1. Manages files and folders.
+2. Runs applications.
+3. Controls computer hardware.
+4. Manages memory.
+5. Provides a user interface.
+
+Conclusion
+
+An operating system helps users operate a computer easily and efficiently.

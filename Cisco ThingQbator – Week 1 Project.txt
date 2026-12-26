@@ -1,0 +1,32 @@
+Cisco ThingQbator – Week 1 Project Log
+
+1. Introduction
+
+This project is part of the Cisco ThingQbator challenge. The aim is to learn computer fundamentals, operating systems, file management and digital safety.
+
+2. My Previous Knowledge
+
+I have basic knowledge of computers and programming. I know Python and C programming.
+
+3. Learning Activities
+
+* Learned about computer hardware and software.
+* Learned about CPU, RAM and storage.
+* Studied operating systems.
+* Practised file and folder management.
+* Learned basic command-line commands.
+* Studied digital safety.
+
+4. Tools Used
+
+* Windows
+* Command Prompt
+* Notepad
+
+5. Learning Outcomes
+
+I improved my understanding of computer fundamentals, operating systems, file management and digital safety.
+
+6. Next Week’s Plan
+
+I plan to learn networking fundamentals and complete the network worksheet.
