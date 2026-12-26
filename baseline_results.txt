@@ -1,1 +1,98 @@
+# BASELINE ASSESSMENT RESULTS
+## Cisco Networking – Domain 3: Emerging Technologies
 
+**Project Title:** AI-Powered Student Assistant  
+**Domain:** Emerging Technologies  
+**Technical Focus:** Cisco Networking and Artificial Intelligence  
+**Assessment:** Week 1 – Baseline Assessment
+
+---
+
+### 1. Project Overview
+
+The project focuses on developing an AI-based application that helps students access information, clarify doubts, and improve their learning experience.
+
+The initial work involved researching AI technologies, identifying project requirements, studying similar applications, and planning the basic system design.
+
+### 2. Existing Technical Knowledge
+
+The baseline assessment covered the following areas:
+
+- Basic understanding of computer networking concepts.
+- Introduction to network architecture.
+- Knowledge of network devices such as routers and switches.
+- Basic understanding of IP addressing.
+- Introduction to routing and switching.
+- Awareness of network security.
+- Understanding of data transfer and network communication.
+- Introductory knowledge of network connectivity and troubleshooting.
+
+### 3. Technologies Identified
+
+The following technologies were identified for the project:
+
+- Python
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
+- HTML
+- CSS
+- JavaScript
+
+### 4. Baseline Assessment – Key Learning
+
+Through the initial assessment, I developed an understanding of:
+
+1. How computers communicate through networks.
+2. The roles of routers and switches.
+3. How data is transferred across networks.
+4. The importance of IP addressing.
+5. Basic networking architecture and connectivity.
+6. The role of Cisco technologies in network communication.
+7. The importance of network security and troubleshooting.
+
+### 5. Current Skill Level
+
+**Overall Level:** Beginner – Foundational Understanding
+
+I have developed introductory knowledge of Cisco Networking concepts and identified the technical areas that require further practical learning.
+
+### 6. Strengths Identified
+
+- Interest in emerging technologies.
+- Basic understanding of networking fundamentals.
+- Awareness of AI and machine learning applications.
+- Ability to identify project requirements.
+- Interest in developing practical technical solutions.
+
+### 7. Areas for Improvement
+
+- Practical configuration of network devices.
+- Understanding networking protocols.
+- Improving network security knowledge.
+- Learning network troubleshooting techniques.
+- Gaining hands-on experience with Cisco Packet Tracer.
+- Improving AI application development skills.
+
+### 8. Initial Project Progress
+
+- Researched AI technologies.
+- Identified project requirements.
+- Studied similar AI-based applications.
+- Planned the basic system design.
+- Identified important application features.
+- Prepared the initial project structure.
+
+### 9. Future Learning Objectives
+
+- Explore Cisco Packet Tracer.
+- Practise basic network configuration.
+- Understand networking protocols.
+- Improve network security knowledge.
+- Develop the basic AI-powered student assistant application.
+- Implement essential features and test the initial prototype.
+
+### 10. Conclusion
+
+The baseline assessment helped establish my initial understanding of Cisco Networking and emerging technologies. It helped identify my current learning level, existing strengths, and areas requiring improvement. This assessment provides a foundation for further practical learning, networking exercises, and project development.
+
+**Assessment Status:** Initial Baseline Completed
