@@ -22,7 +22,7 @@ The Week 1 project log covers:
 
 - [Baseline Assessment](baseline_results.txt) – project overview, baseline knowledge, technologies, strengths, and areas for improvement
 - [Cisco Week 1 Project Log](Cisco%20ThingQbator%20%E2%80%93%20Week%201%20Project.txt) – Week 1 introduction, activities, tools, and outcomes
-- [Computer Fundamentals](Computer%20Fundaments.txt) – basic computer, CPU, RAM, motherboard, HDD, and SSD concepts
+- [Computer Fundamentals](Computer%20Fundamentals.txt) – basic computer, CPU, RAM, motherboard, HDD, and SSD concepts
 - [Operating Systems](Operating%20Systems.txt) – operating system definitions, examples, and core functions
 - [Digital Safety](Digital%20Safety%20%E2%80%93%20Cisco%20ThingQbator.txt) – digital safety coursework notes
 - [Hello](HELLO.TXT) – introductory Cisco ThingQbator practice note
